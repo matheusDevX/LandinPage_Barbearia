@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+    <title>Barbearia Profissional</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="img/logo.png" alt="logo">
+            </div>
+
+            <!-- Botão hamburguer -->
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#about">Quem somos</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#localizacao">Localização</a></li>
+            </ul>
+
+            <div class="socials">
+                <a href="https://www.instagram.com/barber_jatoba/"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <button class="btn-primary" id="btnContatar">Contatar</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <img src="img/main.jpg" alt="Página Principal">
+            <div class="hero-text">
+                <h1>BARBEARIA <span>JATOBÁ</span></h1>
+                <p>Estilos e qualidade em cada corte de cabelo e barba.<br>Agende seu horário!</p>
+                <button class="btn-primary" id="btnAgendar">Agendar Agora</button>
+                <button class="btn-secondary" id="btnAbout">Conhecer</button>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="about-image">
+                <img src="img/about.jpg" alt="Sobre nós">
+            </div>
+            <div class="about-text">
+                <h2>Quem Somos</h2>
+                <p>Na Barbearia <strong>Jatobá</strong>, oferecemos serviços de alta qualidade para homens que valorizam
+                    estilo e cuidado pessoal. Nossa equipe de barbeiros experientes está pronta para proporcionar cortes
+                    modernos, aparos de barba precisos e uma experiência relaxante em um ambiente acolhedor.</p>
+                <button class="btn-primary">Saiba Mais</button>
+            </div>
+        </section>
+
+        <section class="servicos" id="servicos">
+            <h2>Nossos Serviços</h2>
+            <div class="servicos-container">
+                <div class="servico-card">
+                    <img src="img/corte.jpg" alt="Corte de Cabelo">
+                    <div class="card-content">
+                        <h3><i class="fa-solid fa-scissors"></i> Corte de Cabelo</h3>
+                        <p>Estilos modernos e clássicos para todos os gostos.</p>
+                        <button class="btn-primary">Agendar</button>
+                    </div>
+                </div>
+                <div class="servico-card">
+                    <img src="img/barba.jpg" alt="Aparar Barba">
+                    <div class="card-content">
+                        <h3><i class="fa-solid fa-user"></i> Aparar Barba</h3>
+                        <p>Definição e cuidado para uma barba impecável.</p>
+                        <button class="btn-primary">Agendar</button>
+                    </div>
+                </div>
+                <div class="servico-card">
+                    <img src="img/combos.jpg" alt="Combos Especiais">
+                    <div class="card-content">
+                        <h3><i class="fa-solid fa-gift"></i> Combos Especiais</h3>
+                        <p>Pacotes combinados para economizar em estilo.</p>
+                        <button class="btn-primary">Agendar</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="localizacao" id="localizacao">
+            <h2>Localização</h2>
+
+            <!-- Mapa -->
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3909.371105575158!2d-40.3177562!3d-10.5042824!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x76d67f206c7df03%3A0xc642b32b3ba1763d!2sAv.%20Get%C3%BAlio%20Vargas%2C%20165%20-%20Pra%C3%A7a%20onze%2C%20Campo%20Formoso%20-%20BA%2C%2044790-000!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr"
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
+            <!-- Cards de contato -->
+            <div class="localizacao-cards">
+                <div class="card">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <h3>Endereço</h3>
+                    <p>Av. Getúlio Vargas, 165 - Praça Onze, Campo Formoso - BA</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-phone"></i>
+                    <h3>Telefone</h3>
+                    <p>(75) 99999-9999</p>
+                </div>
+                <div class="card">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <h3>WhatsApp</h3>
+                    <p>Fale conosco diretamente pelo WhatsApp</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Botão WhatsApp fixo -->
+    <a href="https://wa.me/5511999999999" target="_blank" class="whatsapp-btn">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Script do menu hamburguer -->
+    <script src="./js/script.js"></script>
+</body>
+</html>
